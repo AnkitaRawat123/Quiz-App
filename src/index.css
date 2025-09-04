@@ -1,0 +1,46 @@
+/* -------------------------------------------
+   Fade-in Animation for Component Entry
+-------------------------------------------- */
+.fade-in {
+  animation: fadeIn 0.5s ease-in; /* Apply the fadeIn keyframes over 0.5s */
+}
+
+/* Keyframes for the fade-in effect:
+   Starts slightly below (translateY) and fully transparent,
+   then moves into place while becoming fully visible */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* -------------------------------------------
+   Button Press Feedback (Shrink on click)
+-------------------------------------------- */
+/* Adds a subtle shrinking effect when the button is actively pressed */
+button:active {
+  transform: scale(0.97); /* Shrinks button to 97% for feedback */
+}
+
+/* -------------------------------------------
+   Responsive Design for Mobile Devices
+-------------------------------------------- */
+/* Applies styles only when screen width is 600px or less */
+@media (max-width: 600px) {
+
+  /* Adds extra padding inside the quiz container for smaller screens */
+  .quiz-container {
+    padding: 20px;
+  }
+
+  /* Ensures buttons are more touch-friendly on small screens */
+  button {
+    font-size: 1rem !important;  /* Increases text size for readability */
+    padding: 12px !important;    /* Increases padding for better touch targets */
+  }
+}

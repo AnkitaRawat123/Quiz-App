@@ -1,0 +1,38 @@
+{
+  "easy": [
+    {
+      "question": "Which HTML tag is used to create a hyperlink?",
+      "options": ["<a>", "<link>", "<href>", "<button>"],
+      "correctIndex": 0
+    },
+    {
+      "question": "Which attribute specifies the URL of an image?",
+      "options": ["alt", "href", "src", "title"],
+      "correctIndex": 2
+    }
+  ],
+  "medium": [
+    {
+      "question": "Which tag defines an ordered list?",
+      "options": ["<list>", "<ul>", "<li>", "<ol>"],
+      "correctIndex": 3
+    }
+  ],
+  "hard": [
+    {
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyperlinks and Text Markup Language",
+        "HyperText Markup Language",
+        "Home Tool Markup Language",
+        "Hyperlinking Text Management Language"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which element provides a caption for a table?",
+      "options": ["<legend>", "<caption>", "<figcaption>", "<th>"],
+      "correctIndex": 1
+    }
+  ]
+}
